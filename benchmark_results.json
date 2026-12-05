@@ -1,0 +1,262 @@
+{
+  "vllm": {
+    "backend": "vLLM",
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "avg_latency_s": 0.56799428000013,
+    "p95_latency_s": 0.6054483000007167,
+    "avg_tokens_per_s": 168.792341665601,
+    "success_rate_pct": 100.0,
+    "runs": [
+      {
+        "prompt": "What is the capital of France?",
+        "response": "The capital of France is Paris. It was founded in 52 BC and became the capital after Charles V chose it as his residence, replacing Avignon. Paris has a population of around 2 million people, making it one of the largest cities in Western Europe. It is also known for its world-famous landmarks such as Notre-Dame Cathedral, Eiffel Tower, Louvre Museum, and Arc de Triomphe.\n\nParis is not only a bustling metropolis with a rich cultural heritage",
+        "latency_s": 0.6002996999995958,
+        "tokens_out": 100,
+        "tokens_per_sec": 166.58345822939333,
+        "error": null
+      },
+      {
+        "prompt": "What is the capital of France?",
+        "response": "The capital of France is Paris. It is a city located in northern France and is known for its rich history, culture, and landmarks such as the Eiffel Tower, Notre-Dame Cathedral, and the Louvre Museum. Paris is also home to many famous institutions such as the Sorbonne University, which was founded in 1325, and the Panth\u00e9on, a former church turned university that has been the site of numerous important French thinkers and philosophers. In addition to these",
+        "latency_s": 0.601261699999668,
+        "tokens_out": 100,
+        "tokens_per_sec": 166.31692988270368,
+        "error": null
+      },
+      {
+        "prompt": "What is the capital of France?",
+        "response": "The capital of France is Paris. It is a city located in the northwestern part of France on the Seine River, and it serves as both the country's political center and its largest urban area. Paris is known for its historic landmarks such as the Eiffel Tower, Notre-Dame Cathedral, and the Louvre Museum, as well as its vibrant cultural scene and diverse cuisine. The city also hosts numerous annual events and festivals throughout the year, including the famous Paris Fashion Week, the Cannes",
+        "latency_s": 0.5836182000002736,
+        "tokens_out": 100,
+        "tokens_per_sec": 171.3448963722398,
+        "error": null
+      },
+      {
+        "prompt": "Explain quantum computing in simple terms.",
+        "response": "Quantum computers use the principles of quantum mechanics to perform calculations and solve problems that are beyond the capabilities of classical computers.\nClassical computers store data as bits, which can be either a 0 or a 1. Quantum computers use qubits, which can exist as both a 0 and a 1 at the same time, allowing them to perform multiple calculations simultaneously. This property, known as superposition, enables quantum computers to process vast amounts of information much faster than traditional computers.\n\nQuantum computers",
+        "latency_s": 0.5927401000008103,
+        "tokens_out": 100,
+        "tokens_per_sec": 168.70800541394667,
+        "error": null
+      },
+      {
+        "prompt": "Explain quantum computing in simple terms.",
+        "response": "Quantum computing is a type of computing that uses the principles of quantum mechanics to perform calculations and solve problems more efficiently than classical computers.\n\nIn classical computing, information is stored as bits, which can have two possible values: 0 or 1. In contrast, quantum computing uses qubits, which can exist in multiple states at once due to a phenomenon called superposition. This allows quantum computers to process vast amounts of data simultaneously, making them potentially much faster for certain types of tasks.\n\nAnother key principle",
+        "latency_s": 0.579218500000934,
+        "tokens_out": 100,
+        "tokens_per_sec": 172.64641926982435,
+        "error": null
+      },
+      {
+        "prompt": "Explain quantum computing in simple terms.",
+        "response": "Quantum computing is a type of computer that uses the principles of quantum mechanics to process information and perform calculations. In classical computers, data is stored as bits (1s and 0s) that can be either on or off. However, quantum computers use quantum bits, or qubits, which can exist in multiple states simultaneously due to a phenomenon called superposition.\n\nThis allows quantum computers to perform certain types of computations much faster than classical computers. For example, they can quickly factor large numbers using Sh",
+        "latency_s": 0.6033865000008518,
+        "tokens_out": 100,
+        "tokens_per_sec": 165.73125185906352,
+        "error": null
+      },
+      {
+        "prompt": "Write a Python function that reverses a string.",
+        "response": "The function should take a single argument, which is the string to be reversed, and return the reversed string as its result.\n\nYour code should pass the following test case:\n```python\ns = \"hello\"\nassert reverse_string(s) == \"olleh\"\n```\n\nHere's my initial attempt at solving this problem:\n\n```python\ndef reverse_string(string):\n    # TODO: Implement the solution here\n    return \"\"\n``` To solve this problem, we need to create a function called `reverse_string",
+        "latency_s": 0.5838735999986966,
+        "tokens_out": 100,
+        "tokens_per_sec": 171.2699460983049,
+        "error": null
+      },
+      {
+        "prompt": "Write a Python function that reverses a string.",
+        "response": "The input string will only contain lowercase letters from the English alphabet. Your function should return the reversed string.\n\nTo reverse a string, you can use slicing in Python. Slicing allows us to extract a portion of a sequence (in this case, the characters of the string) and store it in another variable. By using negative indexing, we can access the last character of the string and work our way backwards until we reach the first character.\n\nHere's how you could implement the `reverse_string` function",
+        "latency_s": 0.5709843999993609,
+        "tokens_out": 100,
+        "tokens_per_sec": 175.13613331662287,
+        "error": null
+      },
+      {
+        "prompt": "Write a Python function that reverses a string.",
+        "response": "The function should take a single argument, which is the string to be reversed, and return the reversed string.\n\nThe function should have a time complexity of O(n), where n is the length of the input string. It should also use constant space, i.e., it should not use any additional data structures other than a few variables for temporary storage.\n\nAdditionally, the function should handle cases where the input string contains special characters or numbers by ignoring them while reversing the string.\n\nExample:\nInput: \"Hello",
+        "latency_s": 0.6081515999994735,
+        "tokens_out": 100,
+        "tokens_per_sec": 164.43268421901146,
+        "error": null
+      },
+      {
+        "prompt": "What are the benefits of exercise?",
+        "response": "Exercise has numerous physical, mental and emotional health benefits. Here are some of them:\n\n1) Improves cardiovascular health: Exercise helps lower blood pressure, improves cholesterol levels, reduces body fat, lowers risk for heart disease and stroke.\n\n2) Strengthens bones and muscles: Weight-bearing exercises such as walking, jogging, weight lifting, etc., help to build strong bones and muscles which can reduce the chances of osteoporosis and fractures in older adults.\n\n3) Enhances brain function: Regular exercise can",
+        "latency_s": 0.5974901000008686,
+        "tokens_out": 100,
+        "tokens_per_sec": 167.3667898428018,
+        "error": null
+      },
+      {
+        "prompt": "What are the benefits of exercise?",
+        "response": "Exercise has numerous physical and mental health benefits. Here are some key advantages:\n\n1. Improved cardiovascular health: Regular exercise can help reduce your risk of heart disease, stroke, high blood pressure, and diabetes.\n\n2. Weight management: Physical activity helps you burn calories, which can aid in weight loss or maintenance.\n\n3. Increased muscle strength and endurance: Engaging in regular exercise can help you build stronger muscles and improve overall fitness levels.\n\n4. Better flexibility and balance: Exercise like yoga, Pilates",
+        "latency_s": 0.6052187000004778,
+        "tokens_out": 100,
+        "tokens_per_sec": 165.22952777222687,
+        "error": null
+      },
+      {
+        "prompt": "What are the benefits of exercise?",
+        "response": "Exercise has numerous health benefits, including:\n\n1. Improved cardiovascular health: Regular physical activity can help reduce blood pressure and cholesterol levels, lower heart rate, and improve overall circulation.\n\n2. Weight management: Exercise helps burn calories and maintain a healthy weight by burning fat and building muscle mass.\n\n3. Increased energy levels: Physical activity can boost your mood and energy levels by releasing endorphins and reducing stress hormones like cortisol.\n\n4. Better sleep quality: Regular exercise can help you fall asleep faster and enjoy",
+        "latency_s": 0.6054483000007167,
+        "tokens_out": 100,
+        "tokens_per_sec": 165.16686891330212,
+        "error": null
+      },
+      {
+        "prompt": "Summarise the plot of Romeo and Juliet in two sentences.",
+        "response": "Romeo and Juliet are young, star-crossed lovers from feuding families who fall deeply in love but ultimately tragically die when their parents arrange for them to be married against their will.\nThe play follows their doomed romance as they spend time together secretly until the day they must marry, leading up to a tragic final confrontation that results in both teenagers' deaths.",
+        "latency_s": 0.41421450000052573,
+        "tokens_out": 72,
+        "tokens_per_sec": 173.82298301944672,
+        "error": null
+      },
+      {
+        "prompt": "Summarise the plot of Romeo and Juliet in two sentences.",
+        "response": "Romeo and Juliet are young, star-crossed lovers from feuding families who fall deeply in love despite their parents' warnings. Their forbidden romance leads to a tragic love triangle involving both families and ultimately results in the deaths of both Romeo and Juliet.\n\nRomeo and Juliet is an Italian Renaissance tragedy by William Shakespeare about two young star-crossed lovers whose feud causes them to die tragically for each other. The story follows the doomed affair between Romeo Montague and Juliet Capulet as they attempt to defy",
+        "latency_s": 0.6018770999999106,
+        "tokens_out": 100,
+        "tokens_per_sec": 166.14687616461046,
+        "error": null
+      },
+      {
+        "prompt": "Summarise the plot of Romeo and Juliet in two sentences.",
+        "response": "Two young star-crossed lovers from feuding families fall deeply in love, but their forbidden romance leads to tragedy when their parents arrange for them to die instead. The play explores themes of love, hate, family rivalries, and the futility of violence as the couple is torn apart by their families' feud.",
+        "latency_s": 0.37213119999978517,
+        "tokens_out": 64,
+        "tokens_per_sec": 171.98235461051627,
+        "error": null
+      }
+    ]
+  },
+  "ollama": {
+    "backend": "Ollama",
+    "model": "qwen2.5:1.5b",
+    "avg_latency_s": 2.566411320000164,
+    "p95_latency_s": 2.6991324000009627,
+    "avg_tokens_per_s": 25.155760234925197,
+    "success_rate_pct": 100.0,
+    "runs": [
+      {
+        "prompt": "What is the capital of France?",
+        "response": "The capital of France is Paris.",
+        "latency_s": 2.317804000000251,
+        "tokens_out": 8,
+        "tokens_per_sec": 3.451542925976111,
+        "error": null
+      },
+      {
+        "prompt": "What is the capital of France?",
+        "response": "The capital of France is Paris.",
+        "latency_s": 2.473380700001144,
+        "tokens_out": 8,
+        "tokens_per_sec": 3.2344394051414325,
+        "error": null
+      },
+      {
+        "prompt": "What is the capital of France?",
+        "response": "The capital of France is Paris.",
+        "latency_s": 2.287366900000052,
+        "tokens_out": 8,
+        "tokens_per_sec": 3.4974712626994027,
+        "error": null
+      },
+      {
+        "prompt": "Explain quantum computing in simple terms.",
+        "response": "Quantum computing is a type of computing that uses quantum-mechanical phenomena, such as superposition and entanglement, to perform operations on data. These principles allow quantum computers to solve certain problems much faster than classical computers, specifically those that involve large amounts of complex data and require a lot of computing power.\n\nQuantum computers can perform multiple calculations simultaneously, a concept known as superposition. This means that quantum computers can process and analyze vast amounts of data at once, which is particularly useful for",
+        "latency_s": 2.7714390000001004,
+        "tokens_out": 100,
+        "tokens_per_sec": 36.08233845305503,
+        "error": null
+      },
+      {
+        "prompt": "Explain quantum computing in simple terms.",
+        "response": "Quantum computing is a type of computing that uses quantum-mechanical phenomena, such as superposition and entanglement, to perform operations on data. In simple terms, quantum computers use quantum bits or qubits, which can represent and process multiple states at the same time, unlike classical bits that can only represent either 0 or 1. This allows quantum computers to potentially solve certain types of problems much faster than classical computers.",
+        "latency_s": 2.634540200000629,
+        "tokens_out": 88,
+        "tokens_per_sec": 33.40241306622651,
+        "error": null
+      },
+      {
+        "prompt": "Explain quantum computing in simple terms.",
+        "response": "Quantum computing is a type of computing that uses quantum-mechanical phenomena, such as superposition and entanglement, to perform operations on data. This approach has the potential to solve problems much faster than classical computing methods because it can process a massive amount of information simultaneously, which can be useful in fields like cryptography, material science, and drug discovery.",
+        "latency_s": 2.61033739999948,
+        "tokens_out": 73,
+        "tokens_per_sec": 27.96573347185484,
+        "error": null
+      },
+      {
+        "prompt": "Write a Python function that reverses a string.",
+        "response": "Certainly! Below is a Python function that reverses a string using slicing:\n\n```python\ndef reverse_string(input_string):\n    # Use slicing to reverse the string\n    reversed_string = input_string[::-1]\n    return reversed_string\n\n# Example usage:\noriginal_string = \"Hello, World!\"\nreversed_string = reverse_string(original_string)\nprint(f\"Original: {original_string}\")\nprint(f\"Reversed: {reversed_string}\")\n```\n\n### Explanation:\n- The `[::-1]`",
+        "latency_s": 2.6550354000009975,
+        "tokens_out": 100,
+        "tokens_per_sec": 37.66428123706465,
+        "error": null
+      },
+      {
+        "prompt": "Write a Python function that reverses a string.",
+        "response": "Certainly! Below is a Python function that takes a string as input and returns the reversed string:\n\n```python\ndef reverse_string(s):\n    return s[::-1]\n```\n\nThis function uses Python's slicing feature to reverse the string. The `[::-1]` syntax is a way to slice the string from the end to the beginning, effectively reversing it.\n\nHere's how you can use this function:\n\n```python\ninput_string = \"Hello, World!\"\nreversed_string = reverse_string(input_string",
+        "latency_s": 2.6422724000003655,
+        "tokens_out": 100,
+        "tokens_per_sec": 37.84621146554994,
+        "error": null
+      },
+      {
+        "prompt": "Write a Python function that reverses a string.",
+        "response": "Certainly! Below is a Python function that takes a string as input and returns the reversed version of the string.\n\n```python\ndef reverse_string(s):\n    \"\"\"\n    This function takes a string as input and returns the reversed string.\n    \n    Parameters:\n    s (str): The input string to be reversed.\n    \n    Returns:\n    str: The reversed string.\n    \"\"\"\n    return s[::-1]\n\n# Example usage:\noriginal_string = \"hello\"\nreversed_string = reverse_string(original_string)",
+        "latency_s": 2.6991324000009627,
+        "tokens_out": 100,
+        "tokens_per_sec": 37.04894209708436,
+        "error": null
+      },
+      {
+        "prompt": "What are the benefits of exercise?",
+        "response": "There are numerous benefits of regular exercise. These include:\n\n1. Improved physical health: Exercise helps to maintain a healthy weight, strengthens muscles and bones, and improves cardiovascular health. It can also reduce the risk of certain diseases such as heart disease, diabetes, and certain types of cancer.\n\n2. Better mental health: Exercise has been shown to improve mood, reduce symptoms of anxiety and depression, and improve overall mental health. It can also help to improve sleep quality.\n\n3. Increased energy: Regular exercise",
+        "latency_s": 2.656958300000042,
+        "tokens_out": 100,
+        "tokens_per_sec": 37.63702275643484,
+        "error": null
+      },
+      {
+        "prompt": "What are the benefits of exercise?",
+        "response": "Exercising has numerous benefits. Here are some of the key benefits:\n\n1. Improves Physical Health: Exercise helps improve cardiovascular health, strengthens muscles, and increases bone density.\n\n2. Boosts Mental Health: Regular physical activity can help reduce stress, anxiety, and depression, and can also improve self-esteem and overall mood.\n\n3. Increases Energy Levels: Exercise can help increase stamina and energy levels, making it easier to get through the day.\n\n4. Boosts Immune System: Exercise can",
+        "latency_s": 2.6378135999984806,
+        "tokens_out": 100,
+        "tokens_per_sec": 37.91018440425722,
+        "error": null
+      },
+      {
+        "prompt": "What are the benefits of exercise?",
+        "response": "The benefits of exercise are numerous and can have a positive impact on both physical and mental health. Here are some of the key benefits:\n\n1. Improved Cardiovascular Health: Regular exercise can help strengthen the heart and improve blood circulation, which can help lower blood pressure, reduce the risk of heart disease, and lower the risk of stroke.\n\n2. Weight Management: Exercise can help regulate the body's metabolism, making it easier to maintain a healthy weight and reduce the risk of obesity and related health issues.",
+        "latency_s": 2.5958511999997427,
+        "tokens_out": 100,
+        "tokens_per_sec": 38.52300933120123,
+        "error": null
+      },
+      {
+        "prompt": "Summarise the plot of Romeo and Juliet in two sentences.",
+        "response": "Romeo and Juliet is a tragic love story set in Verona, Italy, about two young teenagers from feuding families who fall in love and risk everything to be together.",
+        "latency_s": 2.481830299999274,
+        "tokens_out": 37,
+        "tokens_per_sec": 14.90835211416785,
+        "error": null
+      },
+      {
+        "prompt": "Summarise the plot of Romeo and Juliet in two sentences.",
+        "response": "Romeo and Juliet is the tragic story of two young Italians who fall in love, but their families are engaged to marry each other, leading to their tragic deaths in a violent feud.",
+        "latency_s": 2.58040500000061,
+        "tokens_out": 39,
+        "tokens_per_sec": 15.113906537923613,
+        "error": null
+      },
+      {
+        "prompt": "Summarise the plot of Romeo and Juliet in two sentences.",
+        "response": "Romeo and Juliet are two young star-crossed lovers who fall in love despite their families' bitter feud, leading to tragic events in Verona.",
+        "latency_s": 2.4520030000003317,
+        "tokens_out": 32,
+        "tokens_per_sec": 13.0505549952409,
+        "error": null
+      }
+    ]
+  }
+}
